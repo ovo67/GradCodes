@@ -1,0 +1,6 @@
+# Optional runtime dependencies for the vLLM + GPTQ-Marlin INT4 benchmark.
+# Install in a dedicated virtualenv if vLLM's transformers version constraint
+# conflicts with the main training environment:
+#   python -m venv .venv-vllm && .venv-vllm/bin/pip install -r deploy/requirements_vllm.txt
+vllm==0.8.5.post1
+safetensors
